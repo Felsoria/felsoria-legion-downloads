@@ -22,5 +22,6 @@
       "afterSha256": "b60e2e0e86479cb312f8ae3956e604c5d96624d0e6323be3a8de0875d614ad90"
     }
   ],
-  "repairFromVersion": "1.1"
+  "repairFromVersion": "1.1",
+  "applyBotGearDefaults": true
 }
