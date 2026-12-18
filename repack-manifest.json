@@ -1,0 +1,26 @@
+{
+  "fromVersion": "1.0",
+  "toVersion": "1.1.2",
+  "baseFile": "Server/worldserver.exe",
+  "baseSha256": "292b106aa8944741bdd139dbb49f0d9ffa65636817a5ae25c0b4729472c70c2e",
+  "patchUrl": "https://raw.githubusercontent.com/Felsoria/felsoria-legion-downloads/main/Felsoria-Repack-V1.1.2-Update.zip",
+  "sha256": "fac4acb777fa1dcd6b38cc7613bf3e7ce28acafa0685005b5fbd21189403ffcb",
+  "files": [
+    {
+      "path": "Server/bnetserver.exe",
+      "beforeSha256": "b106c8190ffb0203e1c83d98ea7e84de94f1da5fcb7441075f63eed76ba75f4e",
+      "afterSha256": "1fb1be4e0ad9d48badbda17c231e5bb95903e5e19d30c763a2eb6a958e191fc5"
+    },
+    {
+      "path": "Server/worldserver.exe",
+      "beforeSha256": "292b106aa8944741bdd139dbb49f0d9ffa65636817a5ae25c0b4729472c70c2e",
+      "afterSha256": "1ca8e87a7ce49356e10102f8d785351b9b2ca86dbb51b7241391d214ad16901b"
+    },
+    {
+      "path": "SQL/Felsoria-Repack-V1.1.1-World.sql",
+      "beforeSha256": null,
+      "afterSha256": "b60e2e0e86479cb312f8ae3956e604c5d96624d0e6323be3a8de0875d614ad90"
+    }
+  ],
+  "repairFromVersion": "1.1"
+}
