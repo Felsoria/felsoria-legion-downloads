@@ -16,7 +16,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          curl --fail --location --retry 3 https://zlib.net/zlib-1.4.tar.gz -o "$RUNNER_TEMP/zlib-1.4.tar.gz"
+          curl --fail --location --retry 3 https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz -o "$RUNNER_TEMP/zlib-1.4.tar.gz"
           echo "02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584  $RUNNER_TEMP/zlib-1.4.tar.gz" | sha256sum --check
           mkdir -p "$RUNNER_TEMP/zlib-src"
           tar -xzf "$RUNNER_TEMP/zlib-1.4.tar.gz" --strip-components=1 -C "$RUNNER_TEMP/zlib-src"
@@ -31,3 +31,4 @@ jobs:
           curl --fail --location --retry 3 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/.github/publish-launcher-049.py" -o "$RUNNER_TEMP/publish-launcher-049.py"
           export LD_LIBRARY_PATH="$RUNNER_TEMP/zlib-1.4/lib:${LD_LIBRARY_PATH:-}"
           python3 "$RUNNER_TEMP/publish-launcher-049.py"
+
