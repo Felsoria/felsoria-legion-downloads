@@ -1,6 +1,6 @@
 # Felsoria Legion V1.1
 
-Download the [Felsoria Launcher package](https://raw.githubusercontent.com/Felsoria/felsoria-legion-downloads/main/Felsoria-Legion-V1.1-Launcher-V0.5.44.zip). Extract it to a writable Windows folder and start `Felsoria-Launcher.exe` from the extracted `Felsoria-Launcher-V0.5.44` folder. Windows and .NET Framework 4.8 are required.
+Download the [Felsoria Launcher package](https://raw.githubusercontent.com/Felsoria/felsoria-legion-downloads/main/Felsoria-Legion-V1.1-Launcher-V0.5.45.zip). Extract it to a writable Windows folder and start `Felsoria-Launcher.exe` from the extracted `Felsoria-Launcher-V0.5.45` folder. Windows and .NET Framework 4.8 are required.
 
 - **New installation** — Choose **Downloads → Repack** and **Downloads → Client**. The launcher installs each package in the location you choose and fills in the corresponding executable path.
 - **Existing repack or client** — Use **Browse** to select your existing `Start.cmd` or Legion executable. To update an existing repack, stop its servers and database, then select **Update → Update Repack**.
