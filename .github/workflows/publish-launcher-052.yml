@@ -1,4 +1,4 @@
-name: Publish tested Felsoria Launcher 0.5.52
+name: Finalize launcher 0.5.52 release
 on:
   push:
     branches: [main]
@@ -11,11 +11,11 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Publish verified release assets
+      - name: Remove verified obsolete launcher assets
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_SHA: ${{ github.sha }}
-          MODE: publish
+          MODE: cleanup
         shell: bash
         run: |
           python3 - <<'PYCODE'
