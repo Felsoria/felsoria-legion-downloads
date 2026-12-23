@@ -1,5 +1,7 @@
 # Felsoria Legion V1.1 — Launcher V0.5.53
 
+**Official V1.1 release baseline — 23 December 2026:** Repack **1.1**, Launcher **0.5.53**. All development after this baseline belongs to **V1.2**. See the [release history and baseline checksums](CHANGELOG.md).
+
 Download the [Felsoria Launcher package](https://raw.githubusercontent.com/Felsoria/felsoria-legion-downloads/main/Felsoria-Legion-V1.1-Launcher-V0.5.53.zip). Extract it to a writable Windows folder and start `Felsoria-Launcher.exe` from the extracted `Felsoria-Launcher-V0.5.53` folder. Windows and .NET Framework 4.8 are required.
 
 ## Updating an existing launcher
